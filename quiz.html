@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <div class="startButton">
+        <button class="startBtn">Start Quiz</button>
+    </div>
+
+    <div class="infoBox">
+        <div class="info-box-title">
+            Some Rules of this Quiz
+        </div>
+        <div class="info-list">
+            <div class="info-row">1. You will have only 15 seconds per each question.</div>
+            <div class="info-row">2. Once you select your answer, it can't be undone.</div>
+            <div class="info-row">3. You can't select any option once time goes off.</div>
+            <div class="info-row">4. You can't exit from the Quiz while you're playing.</div>
+            <div class="info-row">5. You'll get points on the basis of your correct answers.</div>
+        </div>
+        <div class="footer">
+            <button class="exitBtn">Exit</button>
+            <button class="continueBtn">Continue</button>
+        </div>
+    </div>
+
+    <div class="quiz-box">
+        <div class="quiz-header-section">
+            <div class="quiz-titleContainer">
+                <span>
+                    Awesome Quiz Application 
+                </span>
+                <div class="timelineContainer">
+                    <div class="time-line-title">Time Off</div>
+                    <div class="timeline"></div>
+                </div>
+            </div>
+            <div class="progress-bar">
+            </div>
+        </div>
+        <div class="quiz-content-section">
+            <div class="questionText">
+                
+            </div>
+
+            <div class="option-list-container">
+                <div class="options"></div>
+                <div class="options"></div>
+                <div class="options"></div>
+                <div class="options"></div>
+            </div>
+        </div>
+
+        <div class="quiz-footer-section">
+            <span class="quiz-footer-text">
+                <span class="currentQuestionIndicator">1</span> of 10 Questions
+            </span>
+            <button class="next-button">Next</button>
+        </div>
+
+    </div>
+
+    <div class="result-box">
+        <div class="crown-icon">
+            <i class="fas fa-crown"></i>
+        </div>
+        <br>
+        <div class="completed-text">
+            You've Completed the Quiz!
+        </div>
+        <div class="score-text">
+            and nice, You got 2 out of 10.
+        </div>
+        <div class="resultboxbuttons">
+            <button class="replay-quiz" style="background-color:#007bff;">Replay Quiz</button>
+            <button class="quit-quiz" style="background-color: #fff; color: #007bff;border-color:#007bff;">Quit Quiz</button>
+        </div>
+    </div>
+    <script src="questions.js"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>
